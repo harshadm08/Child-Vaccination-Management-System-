@@ -1,8 +1,4 @@
-[cite: 1]
-
----
-
-### 2. Child Vaccination Management System
+Child Vaccination Management System
 
 ```markdown
 # Child Vaccination Management System
